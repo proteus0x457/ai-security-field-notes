@@ -1,5 +1,7 @@
 # AISB — AI Security Bootcamp Notes
 
+I was fortunate enough to have attended [AI Security Bootcamp](https://aisb.dev/) in Las Vegas August 2026. These are my notes going back through the curriculum, one folder per day.
+
 My notes from the [AI Security Bootcamp](https://aisb.dev/) curriculum. Each day has its own folder with a `notes.md`.
 
 The folders follow the bootcamp's published 7-day outline. The official curriculum is at [aisb.dev](https://aisb.dev/) and may have changed since.
