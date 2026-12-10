@@ -24,6 +24,3 @@ _Related papers. What this builds on, and what it contradicts._
 
 ## So what (for a CISO)
 _What changes for an organization because of this paper?_
-
-## Remember it
-_Mnemonic. Crude is fine._
